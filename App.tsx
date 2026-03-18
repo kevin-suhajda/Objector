@@ -9,7 +9,7 @@ function App() {
     <SafeAreaProvider>
       <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
       <View style={styles.container}>
-        <Text style={styles.text}>Hello World!</Text>
+        <Text style={styles.text}>Hello Everyone!</Text>
       </View>
     </SafeAreaProvider>
   );
@@ -24,7 +24,13 @@ const styles = StyleSheet.create({
   text: {
     fontSize: 24,
     fontWeight: '600',
+    color: 'Pink',
   },
 });
 
-export default codePush(App);
+const codePushOptions = {
+  checkFrequency: codePush.CheckFrequency.ON_APP_START,
+  installMode: codePush.InstallMode.IMMEDIATE,
+};
+
+export default codePush(codePushOptions)(App);

@@ -23,7 +23,7 @@
 	<key>CFBundleVersion</key>
 	<string>$(CURRENT_PROJECT_VERSION)</string>
 	<key>CodePushDeploymentKey</key>
-	<string>aAuK9u4iZXi8sRFVNanUheTyZcPu69982428de577b4000f6c4dd</string>
+	<string>YVN3WQd-uViE5eiJ1qb-RuyFcz4Z67287e66b10dbc6383abe906</string>
 	<key>CodePushServerURL</key>
 	<string>https://codepush.pro/</string>
 	<key>LSRequiresIPhoneOS</key>
